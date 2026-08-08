@@ -1,0 +1,118 @@
+# Exercicio_1
+
+print("ola usuario, vamos fazer alguns calculos ?")
+
+input_1 = float(input("Digite o primeiro número: "))
+input_2 = float(input("Digite o segundo número: "))
+
+
+def escolha():
+    escolher = (
+        input(
+            "voce deseja realizar qual operacao ? soma, subtracao, multiplicacao ou divisao"
+        )
+    ).lower()
+    if escolher == "soma":
+        print("a soma dos numeros é :", input_1 + input_2)
+    elif escolher == "subtracao":
+        print("a subtracao dos numeros é:", input_1 - input_2)
+    elif escolher == "multiplicacao":
+        print("a multiplicacao dos numeros é:", input_1 * input_2)
+    elif escolher == "divisao":
+        if input_2 != 0:
+            print("Divisão:", input_1 / input_2)
+        else:
+            print("Não é possível dividir por zero.")
+
+
+# EXERCICIO_2
+
+nome_usuario = input("Digite seu nome: ")
+idade_usuario = int(input("Digite sua idade: "))
+
+print(f"Olá, {nome_usuario}! Você tem {idade_usuario} anos.")
+
+# Exercicio_3
+print(f"Ola novamente {nome_usuario}, vamos ver os numeros positivos e negativos")
+numero = float(input("Digite um número qualquer: "))
+
+if numero > 0:
+    print("o numero digitado e maior que zero portanto número é positivo.")
+elif numero < 0:
+    print(" numero digitado e maior que zero portanto o número é negativo")
+else:
+    print("O número que voce digitou é ZERO.")
+
+# Exercicio_4
+nota_aluno = float(input(f"Ola {nome_usuario} digite a sua nota de aluno: "))
+
+if nota >= 7:
+    print("Opa… com essa nota voce passa !! Aluno aprovado!")
+else:
+    print("poxa voce nao passou… infelizmente Aluno reprovado.")
+
+    # exercicio_5
+    numero_5 = int(input("Digite um número para sabermos sua tabuada: "))
+
+for i in range(1, 11):
+
+    print(f"a tabuada do numero {numero_5} x {i} = {numero_5 * i}")
+
+# Exercicio_6
+
+numero_6 = int(input("Digite um número para somarmos do 1 ate o numero digitado: "))
+
+for i in range(0, numero_6):
+
+    print(f"segue os resultados {numero_6} + {i} = {numero_6 + i}")
+    
+    #Exercicio_7
+soma = 0
+
+for i in range(10):
+    numero_7 = float(input(f"Digite o {i+1}º número: "))
+    soma += numero_7
+
+media = soma / 10
+
+print("Soma:", soma)
+    
+print("Média:", media)
+
+    #Exercicio_8
+soma=0
+ while True: 
+ numero=float(input("digite um numero: ou digite 0 para sair)"
+  if numero ==0:
+      break 
+  soma+=numero
+  
+ print("A soma dos numeros é:"soma)
+ 
+    #Exercicio 9
+ def maior(a, b):
+    if a > b:
+        return a
+    else:
+        return b
+
+num1 = float(input("Digite o primeiro número: "))
+num2 = float(input("Digite o segundo número: "))
+
+print("O maior número é:", maior(num1, num2))
+
+   #exercicio_10
+maior = None
+menor = None
+
+for i in range(5):
+    numero = float(input(f"Digite o {i+1}º número: "))
+
+    if maior is None or numero > maior:
+        maior = numero
+
+    if menor is None or numero < menor:
+        menor = numero
+
+print("Maior valor:", maior)
+print("Menor valor:", menor)
